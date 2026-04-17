@@ -1,0 +1,74 @@
+.container { width: 50%; margin: auto; overflow: hidden; }
+.menu-table { width: 79%; border-collapse: collapse; margin: 20px 0; }
+.menu-table th, .menu-table td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+.gallery-container { display: flex; flex-wrap: wrap; justify-content: space-around; }
+.gallery-item img { width: 240px; height: 400px; border-radius: 8px; transition: 0.3s; }
+.gallery-item img:hover { transform: scale(1.05); }
+  
+<title>Hotel Menu</title>
+    <link rel="stylesheet" href="style.css">
+
+    <div class="navbar">
+        <a href="index.php">Home</a>
+        <a href="about.php">About Us</a>
+        <a href="menu.php">Menu</a>
+        <a href="gallery.php">Gallery</a>
+        <a href="order.php">Order</a>
+        <a href="contact.php">Contact Us</a>
+    </div>
+
+    <div class="container">
+        <h2>Our Delicious Menu</h2>
+        
+        <table class="menu-table">
+            <tr>
+                <th>Item Name</th>
+                <th>Description</th>
+                <th>Price (FRW)</th>
+            </tr>
+            <tr>
+                <td>Fish</td>
+                <td>Grilled or Fried Tilapia</td>
+                <td>5,000</td>
+            </tr>
+            <tr>
+                <td>Fresh Juice</td>
+                <td>Avocado, Mango, or Passion</td>
+                <td>1,500</td>
+            </tr>
+            <tr>
+                <td>Drinks</td>
+                <td>Water, Soda, and Beer</td>
+                <td>1,000</td>
+            </tr>
+            <tr>
+                <td>Burger</td>
+                <td>Beef burger with cheese</td>
+                <td>3,500</td>
+            </tr>
+        </table>
+        
+        <p><a href="order.php" class="btn">Click here to Order Now!</a></p>
+    </div>
+.gallery-grid {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 15px;     
+    justify-content: center;
+}
+
+
+.gallery-img {
+    width: 200px;      
+    height: 150px;     
+    object-fit: cover; 
+    border-radius: 10px;
+    border: 2px solid #333;
+    transition: 0.3s;
+}
+
+
+.gallery-img:hover {
+    transform: scale(1.1);
+    border-color: #3399ff;
+}
