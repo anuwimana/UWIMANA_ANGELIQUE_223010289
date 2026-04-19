@@ -38,23 +38,23 @@
 
 <script>
 function runConversion() {
-    // 1. Fata amakuru yanditswe mu tuzu (Inputs)
+    
     var amount = document.getElementById('frwAmount').value;
     var rate = document.getElementById('exchangeRate').value;
     var currency = document.getElementById('currencyType').value;
     var resultBox = document.getElementById('displayResult');
 
-    // 2. Reba niba amakuru yuzuye
+    
     if (amount === "" || rate === "" || rate <= 0) {
         resultBox.innerHTML = "Please enter valid amount and rate!";
         resultBox.style.color = "red";
         return;
     }
 
-    // 3. Kora imibare (Division)
+    
     var finalAmount = amount / rate;
 
-    // 4. Erekana igisubizo mu kazu k'umukara 
+    
     resultBox.style.color = "white";
     resultBox.innerHTML = amount + " FRW = " + finalAmount.toFixed(2) + " " + currency;
 }
